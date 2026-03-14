@@ -1,0 +1,13 @@
+[
+    {
+        "nombre": "elian",
+        "apellido": "marte",
+        "fecha_nacimiento": "23/05/2006",
+        "direccion": "hi",
+        "genero": "male",
+        "estado_civil": "soltero",
+        "movil": "8302323",
+        "telefono": "120390132",
+        "correo": "3123123"
+    }
+]
